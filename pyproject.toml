@@ -9,7 +9,7 @@ authors = [
     {name="Machina Ratiocinatrix", email="machina.ratio@gmail.com"},
     {name="Alexander Fedotov", email="alex.fedotov@aol.com"}
 ]
-description = "Ratiocinating-Machine ..."
+description = "A machine that ratiocinates"
 readme = "README.md"
 requires-python = ">=3.10"
 classifiers=[
